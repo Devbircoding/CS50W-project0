@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Google</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <nav>
+        <a href="image.html">Images</a>
+        <a href="advanced.html">Advanced</a>
+      </nav>
+    </header>
+
+    <main class="main-center">
+      <img
+        class="logo"
+        src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png"
+        alt="Google"
+      />
+
+      <form action="https://www.google.com/search" method="GET">
+        <label for="search" class="visually-hidden">Search</label>
+        <input id="search" class="search-box" type="text" name="q" />
+
+        <div class="buttons">
+          <input type="submit" value="Google Search" />
+          <button type="submit" name="btnI" value="I">I'm Feeling Lucky</button>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>

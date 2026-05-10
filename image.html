@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Google Images</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <nav>
+        <a href="index.html">Search</a>
+        <a href="advanced.html">Advanced</a>
+      </nav>
+    </header>
+
+    <main class="main-center">
+      <img
+        class="logo"
+        src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png"
+        alt="Google"
+      />
+      <div class="images-label">Images</div>
+
+      <form action="https://www.google.com/search" method="GET">
+        <label for="img-search" class="visually-hidden">Image Search</label>
+        <input id="img-search" class="search-box" type="text" name="q" />
+        <input type="hidden" name="tbm" value="isch" />
+
+        <div class="buttons">
+          <input type="submit" value="Image Search" />
+        </div>
+      </form>
+    </main>
+  </body>
+</html>
